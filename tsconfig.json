@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    /* Language & Runtime */
+    "target": "ES2024",
+    "lib": ["ES2024"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    /* Project Structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Type Safety */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "useUnknownInCatchVariables": true,
+
+    /* Interop & ESM */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "verbatimModuleSyntax": true,
+
+    /* Developer Experience */
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+
+    /* Build Behavior */
+    "noEmitOnError": true,
+    "sourceMap": true
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
